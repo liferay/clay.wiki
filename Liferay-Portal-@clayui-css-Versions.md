@@ -13,6 +13,8 @@
 |[7.1.0 GA1](https://github.com/liferay/liferay-portal/tree/bf9943b93ff9473888db9fac9695168575fa3ab2)|[2.1.12](https://github.com/liferay/clay/tree/7f4874db0b7a37d651039dbb129f9cb86d0b7e74/packages/clay-css)|[2.x](https://v2.clayui.com/docs/get-started/introduction.html)|[2.1.12](http://pat270.github.io/lexicon/v2.1.12/)|[4.0.0](https://getbootstrap.com/docs/4.0/getting-started/introduction/)|
 |[7.0.4 GA5](https://github.com/liferay/liferay-portal/tree/07af97431ed9c9ce34dfd814fc14adfc5911450d)|[1.0.24](https://github.com/liferay/clay/tree/91a13f3478cf1b41d02f258ad99f0bfd92f7856a)|[1.x](https://liferay.github.io/lexiconcss/)|n/a|[3.3.7](https://getbootstrap.com/docs/3.3/)|
 
+## Other Theme Related Packages
+
 |Liferay Portal|unstyled|styled|classic|admin|frontend-css-common|
 |------|--------|------|-------|-------------------|
 |7.3.4 GA5|5.0.17|5.0.13|4.0.23|4.0.17|5.0.8|
