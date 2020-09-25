@@ -1,5 +1,6 @@
 |Liferay Portal|@clayui/css|Docs|Test Site|Bootstrap|
 |---|---|---|---|---|
+|7.3.x GA6|TBD|[3.x](https://clayui.com/docs/get-started/index.html)|n/a|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
 |[7.3.4 GA5](https://github.com/liferay/liferay-portal/tree/6d28f4266948e7b0eeb14c3e8d16b3d81e02e8bb)|[3.16.0](https://github.com/liferay/clay/tree/c3d6a4b78259655789b4181fea4579605d718f89/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|n/a|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
 |[7.3.3 GA4](https://github.com/liferay/liferay-portal/tree/77b773677e0fa17b1a869414ad66220245ba96a8)|[3.13.0](https://github.com/liferay/clay/tree/0b4bbca3faa7445e2e10acc86d6288d20f2bc9dc/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|n/a|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
 |[7.3.2 GA3](https://github.com/liferay/liferay-portal/tree/0515646c8f638f202d107469cc147172fc7685de)|[3.10.0](https://github.com/liferay/clay/tree/6e5705f47624b1d02c74e55d9cf36555a9709f67/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|n/a|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
@@ -13,10 +14,10 @@
 |[7.1.0 GA1](https://github.com/liferay/liferay-portal/tree/bf9943b93ff9473888db9fac9695168575fa3ab2)|[2.1.12](https://github.com/liferay/clay/tree/7f4874db0b7a37d651039dbb129f9cb86d0b7e74/packages/clay-css)|[2.x](https://v2.clayui.com/docs/get-started/introduction.html)|[2.1.12](http://pat270.github.io/lexicon/v2.1.12/)|[4.0.0](https://getbootstrap.com/docs/4.0/getting-started/introduction/)|
 |[7.0.4 GA5](https://github.com/liferay/liferay-portal/tree/07af97431ed9c9ce34dfd814fc14adfc5911450d)|[1.0.24](https://github.com/liferay/clay/tree/91a13f3478cf1b41d02f258ad99f0bfd92f7856a)|[1.x](https://liferay.github.io/lexiconcss/)|n/a|[3.3.7](https://getbootstrap.com/docs/3.3/)|
 
-## Other Theme Related Packages
 
 |Liferay Portal|unstyled|styled|classic|admin|frontend-css-common|
 |---|---|---|---|---|---|
+|7.3.x GA6|TBD|TBD|TBD|TBD|TBD|
 |7.3.4 GA5|5.0.17|5.0.13|4.0.23|4.0.17|5.0.8|
 |7.3.3 GA4|5.0.15|5.0.11|4.0.21|4.0.15|5.0.7|
 |7.3.2 GA3|5.0.13|5.0.8|4.0.18|4.0.12|5.0.6|
