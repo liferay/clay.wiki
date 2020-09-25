@@ -12,3 +12,18 @@
 |[7.1.1 GA2](https://github.com/liferay/liferay-portal/tree/59148a8775a2b2345694a023683d95b478c483c6)|[2.3.4](https://github.com/liferay/clay/tree/28d67a9701431117107181eeffabd7364e6a5367/packages/clay-css)|[2.x](https://v2.clayui.com/docs/get-started/introduction.html)|[2.3.4](http://pat270.github.io/lexicon/v2.3.4/)|[4.0.0](https://getbootstrap.com/docs/4.0/getting-started/introduction/)|
 |[7.1.0 GA1](https://github.com/liferay/liferay-portal/tree/bf9943b93ff9473888db9fac9695168575fa3ab2)|[2.1.12](https://github.com/liferay/clay/tree/7f4874db0b7a37d651039dbb129f9cb86d0b7e74/packages/clay-css)|[2.x](https://v2.clayui.com/docs/get-started/introduction.html)|[2.1.12](http://pat270.github.io/lexicon/v2.1.12/)|[4.0.0](https://getbootstrap.com/docs/4.0/getting-started/introduction/)|
 |[7.0.4 GA5](https://github.com/liferay/liferay-portal/tree/07af97431ed9c9ce34dfd814fc14adfc5911450d)|[1.0.24](https://github.com/liferay/clay/tree/91a13f3478cf1b41d02f258ad99f0bfd92f7856a)|[1.x](https://liferay.github.io/lexiconcss/)|n/a|[3.3.7](https://getbootstrap.com/docs/3.3/)|
+
+|Liferay Portal|unstyled|styled|classic|admin|frontend-css-common|
+|------|--------|------|-------|-------------------|
+|7.3.4 GA5|5.0.17|5.0.13|4.0.23|4.0.17|5.0.8|
+|7.3.3 GA4|5.0.15|5.0.11|4.0.21|4.0.15|5.0.7|
+|7.3.2 GA3|5.0.13|5.0.8|4.0.18|4.0.12|5.0.6|
+|7.3.1 GA2|5.0.10|5.0.6|4.0.15|4.0.9|5.0.5|
+|7.3.0 GA1|5.0.4|5.0.2|4.0.3|4.0.3|5.0.3|
+|7.2.1 GA2|4.0.17|4.0.21|3.0.28|3.0.26|4.0.4|
+|7.2.0 GA1|4.0.5|4.0.8|3.0.11|3.0.11|4.0.1|
+|7.1.3 GA4|3.0.23|3.0.17|2.0.26|2.0.23|3.0.2|
+|7.1.2 GA3|3.0.17|3.0.13|2.0.22|2.0.19|3.0.2|
+|7.1.1 GA2|3.0.16|3.0.12|2.0.21|2.0.18|3.0.2|
+|7.1.0 GA1|3.0.4|3.0.4|2.0.8|2.0.7|3.0.2|
+|7.0.4 GA5|2.2.2|2.1.1|1.0.37|1.0.35|2.0.5|
