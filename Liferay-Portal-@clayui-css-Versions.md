@@ -1,6 +1,8 @@
 |Liferay Portal|@clayui/css|Docs|Test Site|Bootstrap|
-|---|---|---|---|---|
-|[7.3.6 GA6](https://github.com/liferay/liferay-portal/tree/f193301b2848899b008d51513af62a3b3a9b7888)|[3.18.1](https://github.com/liferay/clay/tree/4d6a1e7627802a6fef0330b1737fd8e086986bd6/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|n/a|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
+|--------------|-----------|----|---------|---------|
+|[7.4.0 GA1](https://github.com/liferay/liferay-portal/tree/ec84d86679146b84af526f96471a730c340dda78)|[3.25.3](https://github.com/liferay/clay/tree/896fc4de2524d0e173b49e8e14a07c69f913520b/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|n/a|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
+|[7.3.6 GA7](https://github.com/liferay/liferay-portal/tree/3cc350081830d5b3ed7848d769d3985a6bbf0469)|[3.19.0](https://github.com/liferay/clay/tree/6b00a1e60deaa3c415dbed5227c3ca6017ac14ea/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|n/a|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
+|[7.3.5 GA6](https://github.com/liferay/liferay-portal/tree/f193301b2848899b008d51513af62a3b3a9b7888)|[3.18.1](https://github.com/liferay/clay/tree/4d6a1e7627802a6fef0330b1737fd8e086986bd6/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|n/a|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
 |[7.3.4 GA5](https://github.com/liferay/liferay-portal/tree/6d28f4266948e7b0eeb14c3e8d16b3d81e02e8bb)|[3.16.0](https://github.com/liferay/clay/tree/c3d6a4b78259655789b4181fea4579605d718f89/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|n/a|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
 |[7.3.3 GA4](https://github.com/liferay/liferay-portal/tree/77b773677e0fa17b1a869414ad66220245ba96a8)|[3.13.0](https://github.com/liferay/clay/tree/0b4bbca3faa7445e2e10acc86d6288d20f2bc9dc/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|n/a|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
 |[7.3.2 GA3](https://github.com/liferay/liferay-portal/tree/0515646c8f638f202d107469cc147172fc7685de)|[3.10.0](https://github.com/liferay/clay/tree/6e5705f47624b1d02c74e55d9cf36555a9709f67/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|n/a|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
@@ -17,7 +19,9 @@
 
 | Liferay Portal | unstyled | styled | classic | admin  | frontend-css-common |
 |----------------|----------|--------|---------|--------|---------------------|
-| 7.3.x GA6      | 5.0.20   | 5.0.15 | 4.0.36  | 4.0.20 | 5.0.8               |
+| 7.4.0 GA1      | 6.0.2    | 6.0.2  | 5.0.0   | 5.0.0  | 6.0.0               |
+| 7.3.6 GA7      | 5.0.23   | 5.0.23 | 5.0.0   | 5.0.0  | 5.0.8               |
+| 7.3.5 GA6      | 5.0.20   | 5.0.15 | 4.0.36  | 4.0.20 | 5.0.8               |
 | 7.3.4 GA5      | 5.0.16   | 5.0.12 | 4.0.22  | 4.0.16 | 5.0.7               |
 | 7.3.3 GA4      | 5.0.14   | 5.0.10 | 4.0.20  | 4.0.14 | 5.0.6               |
 | 7.3.2 GA3      | 5.0.12   | 5.0.7  | 4.0.17  | 4.0.11 | 5.0.5               |
