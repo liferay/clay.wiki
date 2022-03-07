@@ -1,6 +1,10 @@
 |Liferay Portal|@clayui/css|Docs|Test Site|Bootstrap|
 |--------------|-----------|----|---------|---------|
+|[7.4.3.4 GA4](https://github.com/liferay/liferay-portal/tree/e64d3f8d5f0b61fe497d4728f1f2c878d8e589c1)|[3.37.0](https://github.com/liferay/clay/tree/0079c5f752a4c2fd2885e507d466bfd63fe57a9f/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|[3.37.0](https://pat270.github.io/clay3-test-site/v3.37.0/)|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
+|[7.4.2 GA3](https://github.com/liferay/liferay-portal/tree/75354f3482d7c5edb70f4cd72ed8664ce8079842)|[3.31.0](https://github.com/liferay/clay/tree/1d1e05d6b8c59a898dd30c2b0e58d51902cb162c/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|[3.31.0](https://pat270.github.io/clay3-test-site/v3.31.0/)|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
+|[7.4.1 GA2](https://github.com/liferay/liferay-portal/tree/548f3899675d89749f92b7623d25e27d0c4691c7)|[3.29.0](https://github.com/liferay/clay/tree/d639da89b4ac9eddb66a0b5270da046c4da6565d/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|[3.29.0](https://pat270.github.io/clay3-test-site/v3.29.0/)|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
 |[7.4.0 GA1](https://github.com/liferay/liferay-portal/tree/ec84d86679146b84af526f96471a730c340dda78)|[3.25.3](https://github.com/liferay/clay/tree/896fc4de2524d0e173b49e8e14a07c69f913520b/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|[3.25.3](https://pat270.github.io/clay3-test-site/v3.25.3/)|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
+|[7.3.7 GA8](https://github.com/liferay/liferay-portal/tree/29b73b9b896c7d44fb5d1800a402698c303d1cf6)|[3.19.0](https://github.com/liferay/clay/tree/6b00a1e60deaa3c415dbed5227c3ca6017ac14ea/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|[3.19.0](https://pat270.github.io/clay3-test-site/v3.19.0/)|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
 |[7.3.6 GA7](https://github.com/liferay/liferay-portal/tree/3cc350081830d5b3ed7848d769d3985a6bbf0469)|[3.19.0](https://github.com/liferay/clay/tree/6b00a1e60deaa3c415dbed5227c3ca6017ac14ea/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|[3.19.0](https://pat270.github.io/clay3-test-site/v3.19.0/)|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
 |[7.3.5 GA6](https://github.com/liferay/liferay-portal/tree/f193301b2848899b008d51513af62a3b3a9b7888)|[3.18.1](https://github.com/liferay/clay/tree/4d6a1e7627802a6fef0330b1737fd8e086986bd6/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|[3.18.1](https://pat270.github.io/clay3-test-site/v3.18.1/)|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
 |[7.3.4 GA5](https://github.com/liferay/liferay-portal/tree/6d28f4266948e7b0eeb14c3e8d16b3d81e02e8bb)|[3.16.0](https://github.com/liferay/clay/tree/c3d6a4b78259655789b4181fea4579605d718f89/packages/clay-css)|[3.x](https://clayui.com/docs/get-started/index.html)|[3.16.0](https://pat270.github.io/clay3-test-site/v3.16.0/)|[4.4.1](https://getbootstrap.com/docs/4.4/getting-started/introduction/)|
@@ -19,7 +23,11 @@
 
 | Liferay Portal | unstyled (npmjs) | styled (npmjs) | classic (maven) | admin (maven) | frontend-css-common (npmjs) |
 |----------------|------------------|----------------|-----------------|---------------|-----------------------------|
+| 7.4.3.4 GA4    | 6.0.11           | 6.0.9          | 5.0.13          | 5.0.7         | 6.0.3                       |
+| 7.4.2 GA3      | 6.0.7            | 6.0.6          | 5.0.10          | 5.0.4         | 6.0.2                       |
+| 7.4.1 GA2      | 6.0.4            | 6.0.4          | 5.0.5           | 5.0.1         | 6.0.1                       |
 | 7.4.0 GA1      | 6.0.2            | 6.0.2          | 5.0.3           | 5.0.0         | 6.0.0                       |
+| 7.3.7 GA8      | 5.0.25           | 5.0.24         | 4.0.58          | 4.0.35        | 5.0.8                       |
 | 7.3.6 GA7      | 5.0.23           | 5.0.23         | 4.0.52          | 4.0.32        | 5.0.8                       |
 | 7.3.5 GA6      | 5.0.20           | 5.0.15         | 4.0.36          | 4.0.20        | 5.0.8                       |
 | 7.3.4 GA5      | 5.0.16           | 5.0.12         | 4.0.22          | 4.0.16        | 5.0.7                       |
